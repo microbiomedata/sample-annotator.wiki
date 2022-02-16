@@ -1,6 +1,4 @@
-In https://github.com/turbomam/sample-annotator/tree/issue-47-poetry
-
-https://github.com/turbomam/sample-annotator/commits/issue-47-poetry
+See https://github.com/microbiomedata/sample-annotator/pull/48/commits
 
 
 - did some semi-manual reformatting, in the PyCharm default style
