@@ -1,5 +1,6 @@
-Welcome to the sample-annotator wiki!
+# Welcome to the sample-annotator wiki!
 
-Here are some resources we can use for collaboration:
+
+[LBL-DataGood-collaboration-on-biosample-annotation](LBL-DataGood-collaboration-on-biosample-annotation)
 
 ...
