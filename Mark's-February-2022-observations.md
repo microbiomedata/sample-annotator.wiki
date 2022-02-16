@@ -11,7 +11,7 @@ https://github.com/turbomam/sample-annotator/commits/issue-47-poetry
 - not importing anything related to pipenv ecosystem
 - actively working on `Makefile`
 - updated `.gitignore`. checking in **selected** `.idea` content from PyCharm. based on
-- switched to poetry for dependency management, build, publish to PyPI etc
+- switched to poetry for dependency management, build, publish to PyPI etc.
   - requires installing poetry application
   - see `pyproject.toml`
   - run `poetry install` after cloning repo
@@ -28,13 +28,12 @@ https://github.com/turbomam/sample-annotator/commits/issue-47-poetry
   - `config/`...
   - `docs`
   - `sphinx`
-- documentation needs to be updated in general, esp for poetry 
+- documentation needs to be updated in general, esp. for poetry 
   - `ABOUT.md`
   - `CONTRIBUTING.md`
   - `README.md`
 - logging best practices?
 
-sample_annotator
 
 ---
 
@@ -46,4 +45,18 @@ I have started a new `sample_annotator/clients/biosample_sqlite_client.py` and h
 Although I didn't have any trouble running it directly `python sample_annotator/clients/biosample_sqlite_client.py --help`
 
 So I commented out the `Message` import from `.sample_annotator` in `sample_annotator/__init__.py`
+
+My use case is documenting the values that appear in https://turbomam.github.io/mixs-source/rel_to_oxygen_enum/
+
+---
+
+need to add the following `setup.cfg` entry points back as `[tool.poetry.scripts]` in `pyproject.toml`
+
+    sample-util = sample_annotator.sample_utils.main
+    goldapi = sample_annotator.clients.gold_api
+
+also check `setup.cfg` metadata against `pyproject.toml`
+
+
+
 
