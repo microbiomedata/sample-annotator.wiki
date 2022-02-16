@@ -10,7 +10,9 @@ https://github.com/turbomam/sample-annotator/commits/issue-47-poetry
 - commented out all of `utils/flatten.py`... lots of "problems" detected by PyCharm and I just wanted to forge ahead.
 - not importing anything related to pipenv ecosystem
 - actively working on `Makefile`
-- updated `.gitignore`. checking in **selected** `.idea` content from PyCharm. based on
+- added to `.gitignore` and removed redundant bits from previous version. checking in **selected** `.idea` content from PyCharm. based on
+  - https://raw.githubusercontent.com/github/gitignore/main/Python.gitignore
+  - https://github.com/github/gitignore/blob/main/Global/JetBrains.gitignore
 - requiring python 3.9
 - switched to poetry for dependency management, build, publish to PyPI etc.
   - requires installing poetry application
