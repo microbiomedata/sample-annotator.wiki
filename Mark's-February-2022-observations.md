@@ -11,6 +11,7 @@ https://github.com/turbomam/sample-annotator/commits/issue-47-poetry
 - not importing anything related to pipenv ecosystem
 - actively working on `Makefile`
 - updated `.gitignore`. checking in **selected** `.idea` content from PyCharm. based on
+- requiring python 3.9
 - switched to poetry for dependency management, build, publish to PyPI etc.
   - requires installing poetry application
   - see `pyproject.toml`
@@ -21,6 +22,7 @@ https://github.com/turbomam/sample-annotator/commits/issue-47-poetry
 - which testing framework? how to invoke?
   - `pytest`
   - `unittest`
+- need to work on failing GH actions
 - difference between `tests` and `examples`
   - where do inputs and outputs go
 - new `logs` directory
