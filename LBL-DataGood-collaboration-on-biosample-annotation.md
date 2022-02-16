@@ -39,7 +39,7 @@ We can also this Wiki to take collaborative notes and call outimportant web link
 
 ### Goals, Tasks and Resources
 
-**Goals:**
+#### Goals
 
 This _could_ evolve a little over time. DataGood team members should provide your perspectives on where you think you can succeed the most and where you might struggle. I think everybody at LBL wants something useful to come out of this, but we also want this to be fun and rewarding. We are available to help you succeed.
 
@@ -56,7 +56,7 @@ Providing tools that generate **summary statistics** about your findings is an i
 
 Useful summary statistics would include counts of categorical columns, including extracted units and ranges of continuous variables (maybe with histograms?) Are there any values that should be interpreted as N/A or "missing data"? Are there interactions between any of the columns, like if the air temperature is reported in degrees Celsius, is the geographical location more likely to be in Europe than in the US?
 
-*Specific kinds of tasks:*
+#### Specific kinds of tasks
 
 -   Repairing columns that except quantitative values by breaking them into two new columns: values and units. Our precedent is doing that kind of thing with [quantulum](https://pypi.org/project/quantulum3/). Representative columns: air_temp, salinity
 
@@ -87,7 +87,7 @@ NCBI also has some cheat sheets:
 -   [https://www.ncbi.nlm.nih.gov/biosample/docs/packages/MIMS.me.soil.5.0/](https://www.ncbi.nlm.nih.gov/biosample/docs/packages/MIMS.me.soil.5.0/)
 
 
-### Database handoff:
+### Database handoff
 
 -   we publish artifacts that are too large for GitHub on [NERSC's](https://www.nersc.gov/) portal. Our location is [https://portal.nersc.gov/project/m3513/biosample](https://portal.nersc.gov/project/m3513/biosample)
 
@@ -102,7 +102,7 @@ Speaking of indexing, we expect that you will have questions about the required 
 Depending on whether you are using the full database or not, the most important tables for you to become familiar with are `harmonized_wide`/`harmonized_wide_sel_envs` and `non_attribute_metadata`/`non_attribute_metadata_sel_envs`. Those can be joined on the `raw_id` column. Mark will provide some more documentation soon.
 
 
-## Software repositories and practices:
+## Software repositories and practices
 
 In general, your workflow should be contributing executable Python code to [microbiomedata/sample-annotator](https://github.com/microbiomedata/sample-annotator). It has some very good examples of software engineering (especially from Harshad and Chris) but some sloppiness has snuck in from me and others. We expect you to use the flooding workflow, and we will help you achieve that. Just ask!
 
